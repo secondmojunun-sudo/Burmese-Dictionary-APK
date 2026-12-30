@@ -1,0 +1,6 @@
+{
+  "name": "Burmese Dictionary",
+  "description": "Multilingual dictionary for Burmese, English, and Bangla with AI assistance and learning tools",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
